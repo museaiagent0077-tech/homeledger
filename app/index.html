@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Dashboard</title>
+<meta name="description" content="HomeLedger helps the Hartono family plan their month: income, spending by category, budgets, savings goals and a monthly report — all in one place, offline.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/"><span class="brand-mark">H</span> HomeLedger</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Savings Goals</a>
+    <a href="#/report" data-route="report">Monthly Report</a>
+    <a href="#/planner" data-route="planner">Planner</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="site-footer">
+  <p><strong>HomeLedger</strong> — the Hartono family’s household budget. Budi &amp; Sari Hartono, Jakarta. All figures are in Indonesian rupiah (Rp) and are stored only on this device.</p>
+  <p><button class="btn small" data-action="reset-data">Reset to the original November data</button></p>
+</footer>
+</body>
+</html>
